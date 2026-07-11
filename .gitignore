@@ -1,0 +1,9 @@
+envx/
+__pycache__/
+*.pyc
+*.db
+*.log
+.vscode/
+.idea/
+reports/
+graphs/
